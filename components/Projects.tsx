@@ -72,7 +72,7 @@ export default function Projects() {
       tech: ["Python", "TensorFlow", "NLP", "Flask", "React"],
       category: "AI/ML",
       github: "https://github.com/VanshikaChaudhary12/Fake-News-detection",
-      live: null,
+      live: "https://fake-news-detection-fp2j.onrender.com/",
       gradient: "from-green-500 to-teal-500",
       emoji: "📰",
     },
